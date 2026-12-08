@@ -1,5 +1,5 @@
 /* ============================================
-   Northline Studio — Design System
+   Webdoor — Design System
    ============================================ */
 
 :root {
@@ -1570,7 +1570,7 @@ body.nav-open .nav-toggle span:nth-child(3) {
 
 .footer-wordmark {
   font-family: var(--serif);
-  font-size: clamp(2.4rem, 10.2vw, 11rem);
+  font-size: clamp(3.6rem, 21vw, 19rem);
   line-height: 0.75;
   letter-spacing: -0.04em;
   color: rgba(243, 240, 233, 0.07);
@@ -2785,7 +2785,6 @@ body.nav-open .nav-toggle span:nth-child(3) {
 
   .footer-wordmark {
     margin-top: 40px;
-    font-size: clamp(2rem, 10.2vw, 3rem);
   }
 
   .work-toolbar {

@@ -1,4 +1,4 @@
-/* Northline Studio — site interactions */
+/* Webdoor — site interactions */
 (() => {
   'use strict';
 
@@ -162,7 +162,7 @@
       const endpoint = form.getAttribute('action') || '';
 
       if (!endpoint || endpoint.includes('YOUR_FORM_ID')) {
-        setStatus("This form isn't connected to an inbox yet — please email hello@northline.studio in the meantime.", 'error');
+        setStatus("This form isn't connected to an inbox yet — please email hello@webdoor.studio in the meantime.", 'error');
         return;
       }
 
@@ -199,13 +199,13 @@
               : '';
           setStatus(
             details ||
-              "That didn't send. Please check your details and try again, or email hello@northline.studio.",
+              "That didn't send. Please check your details and try again, or email hello@webdoor.studio.",
             'error'
           );
         }
       } catch {
         setStatus(
-          "That didn't send — check your connection and try again, or email hello@northline.studio.",
+          "That didn't send — check your connection and try again, or email hello@webdoor.studio.",
           'error'
         );
       } finally {
