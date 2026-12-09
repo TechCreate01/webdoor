@@ -1,0 +1,9 @@
+# Webdoor
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /account.html
+Disallow: /checkout.html
+Disallow: /order-confirmation.html
+
+Sitemap: https://techcreate01.github.io/webdoor/sitemap.xml

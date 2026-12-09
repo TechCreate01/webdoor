@@ -1,0 +1,10 @@
+{
+  "name": "webdoor-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Webdoor hosting, domains and website platform (static build)",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  }
+}
